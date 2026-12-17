@@ -10,3 +10,10 @@ loginButton.addEventListener('click', function () {
     }
 
 })
+
+let ism = "Ubaydullo"
+let familya = "Solimaxamatov"
+let yosh = 238
+let kasb = "Full Stack Developer"
+let manzil = "Toshkent, Zangiota"
+console.log(`Ism: ${ism}\nFamilya: ${familya}\nYosh: ${yosh}\nKasb: ${kasb}\nManzil: ${manzil}`);

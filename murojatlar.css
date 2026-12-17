@@ -1082,8 +1082,3 @@ tbody tr:last-child td {
     padding-left: 40px;
     box-sizing: border-box;
 }
-
-.filter input{
-    outline-color: var(--primary-orange);
-    out
-}
